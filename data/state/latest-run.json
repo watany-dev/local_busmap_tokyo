@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:40:56.145034+00:00",
+  "generated_at": "2026-11-30T00:41:51.102521+00:00",
   "total": 21,
   "ok": 20,
   "invalid": 0,
@@ -22,10 +22,10 @@
         "status": "ok",
         "path": "data/raw/F020/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/MiyakeVill/AllLine.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/MiyakeVill/AllLine-20250929.zip?st=2026-11-29T00%3A39%3A22Z&se=2026-11-29T00%3A41%3A22Z&sp=r&sv=2018-03-28&sr=b&sig=KPnn7PV40Fx4bCS35Ef1T4aH4IfYkMGLntskmRVUDII%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/MiyakeVill/AllLine-20250929.zip?st=2026-11-30T00%3A40%3A26Z&se=2026-11-30T00%3A42%3A26Z&sp=r&sv=2018-03-28&sr=b&sig=SGxbXeSuro%2FtEtWZuq7rHynoyGI8YIfk%2FJubznhyHkw%3D",
         "size_bytes": 106023,
         "sha256": "636d327d9a4f6511592ad82ad4a0981a444f11449e34ebfbda23810a4f26f92a",
-        "downloaded_at": "2026-11-29T00:40:23.415378+00:00",
+        "downloaded_at": "2026-11-30T00:41:27.052378+00:00",
         "etag": "\"0x8DDFF0E97C0B119\"",
         "last_modified": "Mon, 29 Sep 2025 04:13:49 GMT",
         "reused_existing": false
@@ -34,7 +34,7 @@
         "feed_id": "F020",
         "municipality": "三宅村",
         "service_name": "村営バス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2025-09-29",
         "feed_end_date": "2026-12-31",
@@ -54,13 +54,13 @@
           "trips.txt": 34
         },
         "active_service_ids": [
-          "休日",
-          "休日三池港",
-          "休日伊ヶ谷港",
-          "休日錆ヶ浜港",
           "全日三池港船連絡バス",
           "全日伊ヶ谷港船連絡バス",
-          "全日錆ヶ浜港船連絡バス"
+          "全日錆ヶ浜港船連絡バス",
+          "平日",
+          "平日三池港",
+          "平日伊ヶ谷港",
+          "平日錆ヶ浜港"
         ],
         "active_trip_count": 20,
         "has_shapes": false,
@@ -112,10 +112,10 @@
         "status": "ok",
         "path": "data/raw/F005/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/KitaAllLines.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HitachiAutomobileTransportation/KitaAllLines-20251220.zip?st=2026-11-29T00%3A39%3A24Z&se=2026-11-29T00%3A41%3A24Z&sp=r&sv=2018-03-28&sr=b&sig=jzS0inhiqA5h4TjQGvVPNv7j1cNz4g%2BMqRtPuJAK518%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HitachiAutomobileTransportation/KitaAllLines-20251220.zip?st=2026-11-30T00%3A40%3A27Z&se=2026-11-30T00%3A42%3A27Z&sp=r&sv=2018-03-28&sr=b&sig=u8JugN6Gviz3X%2BjAciSxqV2lnImhSCRTLjR3Ubl7PiE%3D",
         "size_bytes": 33202,
         "sha256": "08644c63272c1b128f2d7fed971002749ba7c3526905321ca328dbbfbc2df819",
-        "downloaded_at": "2026-11-29T00:40:25.268749+00:00",
+        "downloaded_at": "2026-11-30T00:41:28.139737+00:00",
         "etag": "\"0x8DE4DBBEF9A0206\"",
         "last_modified": "Wed, 07 Jan 2026 07:11:10 GMT",
         "reused_existing": false
@@ -124,7 +124,7 @@
         "feed_id": "F005",
         "municipality": "北区",
         "service_name": "Kバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2025-12-20",
         "feed_end_date": "2026-12-31",
@@ -146,10 +146,10 @@
           "trips.txt": 174
         },
         "active_service_ids": [
-          "土日祝",
+          "平日",
           "毎日"
         ],
-        "active_trip_count": 79,
+        "active_trip_count": 96,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -192,10 +192,10 @@
         "status": "ok",
         "path": "data/raw/F021/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/Chiyoda_ALLLINES.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HitachiAutomobileTransportation/Chiyoda_ALLLINES-20260601.zip?st=2026-11-29T00%3A39%3A26Z&se=2026-11-29T00%3A41%3A26Z&sp=r&sv=2018-03-28&sr=b&sig=yvJoigKQNqT6uVU8DDCtbXFoptQ%2F73lP2PlCjnVwiiA%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HitachiAutomobileTransportation/Chiyoda_ALLLINES-20260601.zip?st=2026-11-30T00%3A40%3A28Z&se=2026-11-30T00%3A42%3A28Z&sp=r&sv=2018-03-28&sr=b&sig=C3jZPHYYcccFn8pB3RAbUIrjGnChPbJns1C%2Ff8rrfCg%3D",
         "size_bytes": 29964,
         "sha256": "186f739bdd1da325209c050accf2a3438b199f4552835c25d6c1030f15737dbc",
-        "downloaded_at": "2026-11-29T00:40:26.977667+00:00",
+        "downloaded_at": "2026-11-30T00:41:29.141088+00:00",
         "etag": "\"0x8DEC5EA8E8B1ECB\"",
         "last_modified": "Tue, 09 Jun 2026 05:47:13 GMT",
         "reused_existing": false
@@ -204,7 +204,7 @@
         "feed_id": "F021",
         "municipality": "千代田区",
         "service_name": "風ぐるま",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-06-02",
         "feed_end_date": "2027-12-31",
@@ -225,10 +225,10 @@
           "trips.txt": 91
         },
         "active_service_ids": [
-          "土日祝",
+          "平日",
           "毎日"
         ],
-        "active_trip_count": 45,
+        "active_trip_count": 55,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -270,10 +270,10 @@
         "status": "ok",
         "path": "data/raw/F022/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/TokyoTaitoCity/megurinCCBY40.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/TokyoTaitoCity/megurinCCBY40-20261102.zip?st=2026-11-29T00%3A39%3A27Z&se=2026-11-29T00%3A41%3A27Z&sp=r&sv=2018-03-28&sr=b&sig=GN8Ii6CEAEXmWyef3YcNjlNdACrJRVhyaszKhR3VFrE%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/TokyoTaitoCity/megurinCCBY40-20261102.zip?st=2026-11-30T00%3A40%3A29Z&se=2026-11-30T00%3A42%3A29Z&sp=r&sv=2018-03-28&sr=b&sig=rrnZfpNT%2FW%2FbxHbDzFJxHe9STg9N0z5h3cT9gLGSR0I%3D",
         "size_bytes": 79171,
         "sha256": "94c57169a55b4c93aec0cc293a39928c02ca7012b188669ffd578aae59a96274",
-        "downloaded_at": "2026-11-29T00:40:28.808743+00:00",
+        "downloaded_at": "2026-11-30T00:41:30.220651+00:00",
         "etag": "\"0x8DF388C16421EDD\"",
         "last_modified": "Mon, 02 Nov 2026 02:50:42 GMT",
         "reused_existing": false
@@ -282,7 +282,7 @@
         "feed_id": "F022",
         "municipality": "台東区",
         "service_name": "めぐりん",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-03-01",
         "feed_end_date": "2027-12-31",
@@ -303,10 +303,10 @@
           "trips.txt": 290
         },
         "active_service_ids": [
-          "土日祝",
+          "平日",
           "毎日"
         ],
-        "active_trip_count": 119,
+        "active_trip_count": 171,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -348,10 +348,10 @@
         "status": "ok",
         "path": "data/raw/F010/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/KokubunjiCity/kokubunji_city_bunbus.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/KokubunjiCity/kokubunji_city_bunbus-20260105.zip?st=2026-11-29T00%3A39%3A29Z&se=2026-11-29T00%3A41%3A29Z&sp=r&sv=2018-03-28&sr=b&sig=uBoistXW%2FAnE7UlO6cp87KV04X%2FRftHMUUVtrE0iKMM%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/KokubunjiCity/kokubunji_city_bunbus-20260105.zip?st=2026-11-30T00%3A40%3A30Z&se=2026-11-30T00%3A42%3A30Z&sp=r&sv=2018-03-28&sr=b&sig=%2Biyn4bGNYYQiz5j8EwPM0VXuLNtomwbJ2L2%2BIe22Ols%3D",
         "size_bytes": 36409,
         "sha256": "68e4ccb129d94c343d45b07fe769e43443039bcb1540fc00f3d5b60467dff8ec",
-        "downloaded_at": "2026-11-29T00:40:30.513423+00:00",
+        "downloaded_at": "2026-11-30T00:41:31.276525+00:00",
         "etag": "\"0x8DE445C3BB7F8A0\"",
         "last_modified": "Fri, 26 Dec 2025 08:53:26 GMT",
         "reused_existing": false
@@ -360,7 +360,7 @@
         "feed_id": "F010",
         "municipality": "国分寺市",
         "service_name": "ぶんバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-01-05",
         "feed_end_date": "2027-06-30",
@@ -383,9 +383,10 @@
           "trips.txt": 143
         },
         "active_service_ids": [
+          "平日",
           "毎日"
         ],
-        "active_trip_count": 140,
+        "active_trip_count": 143,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -429,10 +430,10 @@
         "status": "ok",
         "path": "data/raw/F012/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/kunitachicity/feeds/aoyagikko/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/kunitachicity/aoyagikko/973bcd3a-3155-4f2b-83ac-e9f64c30d859/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_kunitachicity_aoyagikko_20260113_20260121162041.zip&AWSAccessKeyId=ASIARI5CFYANBWLNUT4I&Signature=0q7icRHDEbbU5QugAOQAO5ixFRE%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkYwRAIgAo3CEWp0ugh2EdkTQ0vaf41d1ITZb%2FxBJm15H39DeocCICxd8%2Fl1aO6mPvRfgh262HKwdKBDexy2lpTtgp8ztvXnKtkECPn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDg3ODUwMDc0MTM4IgzaTVRdDKvDGRN8qkIqrQRs2jakJ46q%2FQy5uB7CcCchls3UpglFdJB6dASKghk7G%2FF4eVhgrFfc8e%2FaE9DApfX4g%2BYDAfExWHraF1EeLAxqTveA5DLPl%2B3pDhz0BKpWXEdPjqVkZZ%2FAhpgruCbBEpLLLM197G4sWyPMAUHoNcHdCf7anRauMAO7F3A%2B1Sz%2BIy7cX4jFlmP1WI0OfDkYUnNtc088JOVT3Q60rsHuZzR7oBtvlDKNjxTGuOERjdqQSJTk0N4moCXBd6DH7ReBYWDrte%2FHkWBMohArJSfWLxEImaPGcfoq8yUvxlLUTwuIAXOjJqN%2FMMUSHVlaRE8zF9iiZ%2Bttj%2BSCKzYSr8qaVC3Yv1cHIATDhTKu1bsTk%2FRo4WVRUilOY22Ha2yMEcJn64n1nTDdSJ26mnUz%2BLZuQYpt%2FIWwK6eaKMlf0yACURm8MtS1MHbgX93H3kESlKwDUanZcVDxLS1Bwz%2B9yGO0j2%2FMawo6S9B9V9g1t89s0Ze%2FK9Nam5Vis9m1SVm9R9FvxxXOrBMR7iOwPjLmHxyee75hsEsRPw9F2f5HA3j76Kp%2F5GBqeR%2F2iiOMTsoV6SAiCrTm8Eo20zt4p5rMtR7wIP2uNToy%2BvfXKakkapJm1aHIqJwOp9zerI4AOe%2BVtnlo7c%2FBeeQNODa%2FSFIHYzCagz%2BdjcwhqwPq53KzvXCSGpfvS%2FCwGnVyYhW%2ByIYCmXVXnjZwCMqI1umFOdzojDhJGK54gENls5IFnJsOFqEsVTDp4a3YBjqkAfTlLvuvYtbS7D1iRzOTRCkVOoMX4ieVle95U0T%2Fm%2FLu4m7AxUmZw4L4i5yr19WAxElJ97OUQvTb%2FYV%2FLCL%2BzYUMlvABgM6zdffu9ijStQ%2FpKYapJsri5fyT2EMDKunZ1EHKFceUCoPxWO%2BtXSb9ztcw4b8IwFb1rF2K1Xbn8NqPark7hX0hS%2F7cQtHI9ahZm8mkHJP5cdxT7Tu7mP2U0%2BZ8nijG&Expires=1795912891",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/kunitachicity/aoyagikko/973bcd3a-3155-4f2b-83ac-e9f64c30d859/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_kunitachicity_aoyagikko_20260113_20260121162041.zip&AWSAccessKeyId=ASIARI5CFYANCOOUA7N2&Signature=5DRm3k4hHPnJlBenF1d05Kh9ykk%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEgaDmFwLW5vcnRoZWFzdC0xIkYwRAIgSJW0C1jXJVvz8DsIcwhiB%2FhdHVrMVFotB0ByteBJGS0CIEm1K9bdGLO7LMmQGkvD6avplYfv7ugdoACQEXxJy0dEKtAECBIQBRoMMDg3ODUwMDc0MTM4IgwRnb%2Bc1bi1mfuJxxoqrQSB7RYTEVsScOG5F5huaiX%2FyL1b%2Be2EeszxG1w%2FI8Sdk2vFvQ3%2FKQjIEj39BSKtiaY%2FgYxJzelekBC0K1iyNYwH1eCPAFmdI1DmZx0eVED5pDr8gNgOe19fH1%2BlB9wBuJxmghwIcH6taLsKxIY23%2F4F6rXDKaSj7Mn9Xqh5vEophSJfSreIbPXXxsJHSciDPJpAJ67BBrgY%2BqFZrL9yRO4bSLWk%2BLW%2FDWr7WtcypBRAijMFopHRfdf8%2FAtdXRk%2F3YraKxk6CvYvVTnMJRVf7W%2Bz0sDGehwbVP0iX1RUuc1KaG%2FjMMXOkFvTrRt%2BxOofeRF1gosOaiL3AkU9IvGXHCW%2BeP8lYFv0wnj4fESJnE4Pl1pmbLjBBELH%2BixuBF3yYjDAEV%2BhNjZe6uLdbSPjqQCfyhrYIWZrGv16hBojG41y%2BOyXCJbmCC%2BU4fooWQ53TF9Tzk21jn8bVUlL6cNrBlcHnylS4aOPtZqVzfHVhZFlZPh5NEMcgecyJaocK2bouja5OztugSWFWSqG13OtcXOUMfgSzmRPl%2FRVHZVP3SfzIOIkGZmBByjBdUvpKu8I%2FW%2BOW5qSNhcNwXbkgX7GIVV3uFIfg9f1R%2B3usQ9VkliLZEk9DUKOq1NvRKhP55CvB7iTV2bUUX%2Fv4PlTQECuM1KoPQwIa5NlWhgq2zJ%2Fvf3YRq0IwLg8FXAp6oudmKfR2PfDhr50b0oQZ0tLYf9fW4nwhl5WEGZ%2BAj7YK2ApaTDDhbPYBjqkAYiag%2BMp4%2Fc9RpC44reAcl%2FaHZQfrDINnsPM0JPx9vu2ebnm%2FQk9jAAHxLrft2ZMfbN3l0sZ974QyRldt3wZZQrNI2kkFl8cZOjrWv4dAqh4aJTglTRIf4M5COwHJs937dvhJ0hk9UZxK4skjzFSI3EXiVQDSlIMjbMUh7MKHX6lRawLci3AUvrKksSdPajGXebzNeA10N2VGm%2BksFSHNSVw7276&Expires=1795999351",
         "size_bytes": 10973,
         "sha256": "5e856c939fa0a61864d0e456d33841177d9494905c17ea38de48abb7031236c1",
-        "downloaded_at": "2026-11-29T00:40:31.719712+00:00",
+        "downloaded_at": "2026-11-30T00:41:32.337296+00:00",
         "etag": "\"bf4c7294939ec0ce6df62090e4e9fb04\"",
         "last_modified": "Wed, 14 Jan 2026 01:04:23 GMT",
         "reused_existing": false
@@ -441,7 +442,7 @@
         "feed_id": "F012",
         "municipality": "国立市",
         "service_name": "あおやぎっこ",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-01-13",
         "feed_end_date": "2027-01-12",
@@ -462,8 +463,10 @@
           "translations.txt": 53,
           "trips.txt": 22
         },
-        "active_service_ids": [],
-        "active_trip_count": 0,
+        "active_service_ids": [
+          "平日土"
+        ],
+        "active_trip_count": 22,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -481,18 +484,9 @@
           "translations.txt",
           "trips.txt"
         ],
-        "issues": [
-          {
-            "severity": "warning",
-            "code": "no_active_service",
-            "message": "No active service_id found for 2026-11-29",
-            "table": null,
-            "row": null,
-            "sample": []
-          }
-        ],
+        "issues": [],
         "error_count": 0,
-        "warning_count": 1,
+        "warning_count": 0,
         "is_valid": true
       },
       "stop_count": 21,
@@ -515,10 +509,10 @@
         "status": "ok",
         "path": "data/raw/F011/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/kunitachicity/feeds/kunikko/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/kunitachicity/kunikko/e5302837-590c-40f3-a05f-495e13ddd35b/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_kunitachicity_kunikko_20260901_20260728113801.zip&AWSAccessKeyId=ASIARI5CFYANOLQQZJWS&Signature=atKltRbDEI9XuNCuS8DvYXeiJFc%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkcwRQIhALLiMbMj%2FIIskcGkeHZlm3oovGOkUTsHj6BcssfwQ%2FjGAiAGQvykLQI5J8S5n0Ktt859aViE76t4pNDTlSh51ubgECrZBAj5%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA4Nzg1MDA3NDEzOCIMXOWoJVmcq7x68m34Kq0Ekh0x9tnJcsVtSvXqO2ke1DW0aEkOms4oLvABH2Poy4FPmVgezzNGeBjvwPD%2FuXzqDZ6rPWwv21UZwAK1v9xBVjrC6adHhXi8DPadlgWrH2Odut4JPfMuGt3QioHCkfGTo3Jgor4ij138kJWW1HO7hiBFjASIXisucEqXPi5Gd8Uc%2FkccFUKPxUOqAbBaGfkuSDmgSvMvKqk9pbHU2HQcUfJiw%2BcVl7s4X0txiJXW3m4gTDEiMzKUnpbpaO%2Fo1h%2B2w5dpi%2FoVo1rpG44F585SdGNpFWuHuJnyzUJpBNGTc9TJK7BplzLmQakc9koL2rJbuFxOqwDzz%2F2zbHmWcNdbl2kT2GdhBdZUnV2PPr9InVM8II%2FIXdMTPbfHrkP5N%2BhlaImoV3nQoyH4fP9GaIRU0P%2BEADjzR8%2BjEvZpPjVkdi0ekortUGXajJN6Ffo5IBUtneLwLKIfq6zTjDR6Ot4cxIIOGqMLZHss7Q1bDIGhN9i%2Ff99t2fF6qsCzg47J5A6wTOM%2BbTavrRqkR5kL1dwoEyEOMygfExJ%2BTno3c0Xb7bbOe1%2Bahi0w%2Fscrxp6OYntZfI8Jxo3urSQuoxBlHyVFv8e%2BxZ82EbCeoHGeolmanOUjVb1RmxcD1q%2B40Eqcc%2Bjnqg9JUUfSoNZvjN0oFnHNEEHiG9RaRxMO%2FhcBXHFDydJSENJJfOiVCKANTNIEhh7%2F%2FnY1h3NT8G1W4T0KUj%2FiHwZQx9hN%2F4UlD30%2Fi0Qw6eGt2AY6owHPvEdp8Sv6rw9ACyDpBfVXFv1X2kFUuUxUQJD7uaKR4Xgho%2FeIdFQPXhrCcTJEtYRmEzW%2FK%2F9Xl1r4JP%2BvI2nM%2FRm8iynqLDMtqCFuaMgyYSNGdjcl3VygdMuOedCobYayqspYpT1MQUGixJmJtKLxA2Db%2BssXdgcrDM9C4guEwMIaaMlwRz8tpmHVbiQEcxvF%2Bx4pDm6E09qwRWbj1iGQYUl5&Expires=1795912892",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/kunitachicity/kunikko/e5302837-590c-40f3-a05f-495e13ddd35b/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_kunitachicity_kunikko_20260901_20260728113801.zip&AWSAccessKeyId=ASIARI5CFYANFM3MCAVH&Signature=jwush5hIiVrPZ14epKwyISG3kyM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEkaDmFwLW5vcnRoZWFzdC0xIkgwRgIhANjTeTkbs5RJpk%2BQ4t6CN7dMdpF%2BFELi2UhvHMEEh3QKAiEAi5Vpjj7pDFCm04D89M0%2Bk85tIxxS58YC2sylrfxJbT4q0AQIERAFGgwwODc4NTAwNzQxMzgiDCoatLYmaRmufs5ggCqtBBxvrMMubRDImWIikAm%2FnAmkJDLd0MH7xhRFV%2FvndgnW6%2FopHakrc%2FJDw6J4rcyuV7F%2F5V5iPF%2Bj8%2B7P9Ws7w4pEC3eDxlQ%2FY%2BIk1HHDWfTmO0kpUAItHKuCY4lh4I48y7XFPcEcwDR3mgIGUb6bGFaokn2GbFjS1lE%2Ft8dkh3l%2FA5Do7kfp7jPINrQD%2BhB%2FRMMQnWSFMMjh33u50K53WbFrz4zdw4ZoItWwfhWVF4Flg1ULRe7Ogx%2BEGqKgMBV3OeYmxEfsiFTVE6%2FTB72ZF2lMoAHqSJZ8zYBm7c7Z%2FoHdHqVeMBUw2s2uVDGMTTYJM0BQAVskKJSN76YQmTVPKKCmQw0LeCNEyKLE8hZHZNWG1UG8F8RJw6pJuuuyfWW8yMugjDM4n0g4graS76QcsgzwArrQSh0KOQkyrPLqdUcR%2FLVSFvdD4gUxofhIX%2BtGsqTubMhnlhbKaanRKmFiLx3A%2F8mKVe9wzaqPxKZ3L0fOiM2W6oZM12Hs%2FXqTOUGnt%2FwKCnInZruI2jjtPBI87A384m5RXnueRmjgk%2Bf1Ft%2BiJju1QGPmwHA%2Bijqh6S8sthvPIyQ3tODCOm7tC4NCPAot%2FpdD0gY37%2BIyiQbdjtugN3srrVkyTJ8tUeRynsICb8EywQiUtqU86iCiLgFjRdilhAYNitC6izSTlU2j4FpyrarXZuyo6umLG5nmtXySmEiCk%2BZjrqxCmh37yPiXl2UUy1htE4KH5Ej8F6VyMN2Ls9gGOqIBDytLi6mWueG6rDr5jxFaEi1MiocOEj4Yq6im9AOV6zSMpHIjfLkpmzkO76oAv%2FfIlXO4lWq%2FuDYjU6W9j4dS7uVkLcrLN9Q6ky6j8okDfQpWSG10UlFS6jGYbhaXuBAr8vCaZLqkRUYOaaUVRsHRWRljmsW7ygD9yWPgODShSuLZ7HGzhwjbvsuIxQCKoD%2FO7kSjLz08Vv2ckGXm82nibPzR&Expires=1795999352",
         "size_bytes": 22920,
         "sha256": "20ab25803af5711ed5b91c064675a00b2a684146802cacb92c6a77d65e985a91",
-        "downloaded_at": "2026-11-29T00:40:32.873236+00:00",
+        "downloaded_at": "2026-11-30T00:41:33.318372+00:00",
         "etag": "\"2723e9b47fd551a773ef95db654f782f\"",
         "last_modified": "Thu, 23 Jul 2026 04:57:47 GMT",
         "reused_existing": false
@@ -527,7 +521,7 @@
         "feed_id": "F011",
         "municipality": "国立市",
         "service_name": "くにっこ",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-09-01",
         "feed_end_date": "2027-08-31",
@@ -594,10 +588,10 @@
         "status": "ok",
         "path": "data/raw/F023/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/ogasawaravillage/feeds/o/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/ogasawaravillage/o/1cc35330-4357-491b-9356-00803b73feba/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_ogasawaravillage_o_20260210_20260210150856.zip&AWSAccessKeyId=ASIARI5CFYANBWLNUT4I&Signature=jW2wHQkL3ubukk%2FojdVi5238s7Q%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkYwRAIgAo3CEWp0ugh2EdkTQ0vaf41d1ITZb%2FxBJm15H39DeocCICxd8%2Fl1aO6mPvRfgh262HKwdKBDexy2lpTtgp8ztvXnKtkECPn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDg3ODUwMDc0MTM4IgzaTVRdDKvDGRN8qkIqrQRs2jakJ46q%2FQy5uB7CcCchls3UpglFdJB6dASKghk7G%2FF4eVhgrFfc8e%2FaE9DApfX4g%2BYDAfExWHraF1EeLAxqTveA5DLPl%2B3pDhz0BKpWXEdPjqVkZZ%2FAhpgruCbBEpLLLM197G4sWyPMAUHoNcHdCf7anRauMAO7F3A%2B1Sz%2BIy7cX4jFlmP1WI0OfDkYUnNtc088JOVT3Q60rsHuZzR7oBtvlDKNjxTGuOERjdqQSJTk0N4moCXBd6DH7ReBYWDrte%2FHkWBMohArJSfWLxEImaPGcfoq8yUvxlLUTwuIAXOjJqN%2FMMUSHVlaRE8zF9iiZ%2Bttj%2BSCKzYSr8qaVC3Yv1cHIATDhTKu1bsTk%2FRo4WVRUilOY22Ha2yMEcJn64n1nTDdSJ26mnUz%2BLZuQYpt%2FIWwK6eaKMlf0yACURm8MtS1MHbgX93H3kESlKwDUanZcVDxLS1Bwz%2B9yGO0j2%2FMawo6S9B9V9g1t89s0Ze%2FK9Nam5Vis9m1SVm9R9FvxxXOrBMR7iOwPjLmHxyee75hsEsRPw9F2f5HA3j76Kp%2F5GBqeR%2F2iiOMTsoV6SAiCrTm8Eo20zt4p5rMtR7wIP2uNToy%2BvfXKakkapJm1aHIqJwOp9zerI4AOe%2BVtnlo7c%2FBeeQNODa%2FSFIHYzCagz%2BdjcwhqwPq53KzvXCSGpfvS%2FCwGnVyYhW%2ByIYCmXVXnjZwCMqI1umFOdzojDhJGK54gENls5IFnJsOFqEsVTDp4a3YBjqkAfTlLvuvYtbS7D1iRzOTRCkVOoMX4ieVle95U0T%2Fm%2FLu4m7AxUmZw4L4i5yr19WAxElJ97OUQvTb%2FYV%2FLCL%2BzYUMlvABgM6zdffu9ijStQ%2FpKYapJsri5fyT2EMDKunZ1EHKFceUCoPxWO%2BtXSb9ztcw4b8IwFb1rF2K1Xbn8NqPark7hX0hS%2F7cQtHI9ahZm8mkHJP5cdxT7Tu7mP2U0%2BZ8nijG&Expires=1795912893",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/ogasawaravillage/o/1cc35330-4357-491b-9356-00803b73feba/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_ogasawaravillage_o_20260210_20260210150856.zip&AWSAccessKeyId=ASIARI5CFYANFM3MCAVH&Signature=Q6WhkH5t9%2FJYGw5FMFO0D8jg69w%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEkaDmFwLW5vcnRoZWFzdC0xIkgwRgIhANjTeTkbs5RJpk%2BQ4t6CN7dMdpF%2BFELi2UhvHMEEh3QKAiEAi5Vpjj7pDFCm04D89M0%2Bk85tIxxS58YC2sylrfxJbT4q0AQIERAFGgwwODc4NTAwNzQxMzgiDCoatLYmaRmufs5ggCqtBBxvrMMubRDImWIikAm%2FnAmkJDLd0MH7xhRFV%2FvndgnW6%2FopHakrc%2FJDw6J4rcyuV7F%2F5V5iPF%2Bj8%2B7P9Ws7w4pEC3eDxlQ%2FY%2BIk1HHDWfTmO0kpUAItHKuCY4lh4I48y7XFPcEcwDR3mgIGUb6bGFaokn2GbFjS1lE%2Ft8dkh3l%2FA5Do7kfp7jPINrQD%2BhB%2FRMMQnWSFMMjh33u50K53WbFrz4zdw4ZoItWwfhWVF4Flg1ULRe7Ogx%2BEGqKgMBV3OeYmxEfsiFTVE6%2FTB72ZF2lMoAHqSJZ8zYBm7c7Z%2FoHdHqVeMBUw2s2uVDGMTTYJM0BQAVskKJSN76YQmTVPKKCmQw0LeCNEyKLE8hZHZNWG1UG8F8RJw6pJuuuyfWW8yMugjDM4n0g4graS76QcsgzwArrQSh0KOQkyrPLqdUcR%2FLVSFvdD4gUxofhIX%2BtGsqTubMhnlhbKaanRKmFiLx3A%2F8mKVe9wzaqPxKZ3L0fOiM2W6oZM12Hs%2FXqTOUGnt%2FwKCnInZruI2jjtPBI87A384m5RXnueRmjgk%2Bf1Ft%2BiJju1QGPmwHA%2Bijqh6S8sthvPIyQ3tODCOm7tC4NCPAot%2FpdD0gY37%2BIyiQbdjtugN3srrVkyTJ8tUeRynsICb8EywQiUtqU86iCiLgFjRdilhAYNitC6izSTlU2j4FpyrarXZuyo6umLG5nmtXySmEiCk%2BZjrqxCmh37yPiXl2UUy1htE4KH5Ej8F6VyMN2Ls9gGOqIBDytLi6mWueG6rDr5jxFaEi1MiocOEj4Yq6im9AOV6zSMpHIjfLkpmzkO76oAv%2FfIlXO4lWq%2FuDYjU6W9j4dS7uVkLcrLN9Q6ky6j8okDfQpWSG10UlFS6jGYbhaXuBAr8vCaZLqkRUYOaaUVRsHRWRljmsW7ygD9yWPgODShSuLZ7HGzhwjbvsuIxQCKoD%2FO7kSjLz08Vv2ckGXm82nibPzR&Expires=1795999353",
         "size_bytes": 8196,
         "sha256": "e576efcbcdb9688a75b3f6c29d5e6809e07752b90e0355720fea5eaaa8fe5f8c",
-        "downloaded_at": "2026-11-29T00:40:34.242435+00:00",
+        "downloaded_at": "2026-11-30T00:41:34.202995+00:00",
         "etag": "\"4de6d5b1498b774c4825cdf1aadbf415\"",
         "last_modified": "Tue, 10 Feb 2026 06:07:14 GMT",
         "reused_existing": false
@@ -606,7 +600,7 @@
         "feed_id": "F023",
         "municipality": "小笠原村",
         "service_name": "村営バス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-02-10",
         "feed_end_date": "2027-02-10",
@@ -627,9 +621,9 @@
         },
         "active_service_ids": [
           "全日",
-          "土日祝"
+          "平日"
         ],
-        "active_trip_count": 18,
+        "active_trip_count": 24,
         "has_shapes": false,
         "files": [
           "agency.txt",
@@ -679,10 +673,10 @@
         "status": "ok",
         "path": "data/raw/F003/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/AllLines.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HitachiAutomobileTransportation/AllLines-20260401.zip?st=2026-11-29T00%3A39%3A34Z&se=2026-11-29T00%3A41%3A34Z&sp=r&sv=2018-03-28&sr=b&sig=loPBc5b6sDIZKN7voFcLPgjwgqLwZIxZbjsKFMpCM84%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HitachiAutomobileTransportation/AllLines-20260401.zip?st=2026-11-30T00%3A40%3A34Z&se=2026-11-30T00%3A42%3A34Z&sp=r&sv=2018-03-28&sr=b&sig=%2BqcvUShus8nErOyAqMHTYChD6eG9no23PWsrrBRrmyI%3D",
         "size_bytes": 49303,
         "sha256": "082a9e6443644ea9d6f54c7f4f8195c329530fb54facee0218bdcbb924c9e73b",
-        "downloaded_at": "2026-11-29T00:40:35.739464+00:00",
+        "downloaded_at": "2026-11-30T00:41:35.181993+00:00",
         "etag": "\"0x8DE8FAE55B039A2\"",
         "last_modified": "Wed, 01 Apr 2026 05:20:05 GMT",
         "reused_existing": false
@@ -691,7 +685,7 @@
         "feed_id": "F003",
         "municipality": "文京区",
         "service_name": "Bーぐる",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-03-20",
         "feed_end_date": "2027-12-31",
@@ -713,10 +707,10 @@
           "trips.txt": 151
         },
         "active_service_ids": [
-          "土日祝",
+          "平日",
           "毎日"
         ],
-        "active_trip_count": 71,
+        "active_trip_count": 113,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -762,10 +756,10 @@
         "status": "ok",
         "path": "data/raw/F025/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/TokyoSuginamiCity/GreenSlowMobility.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/TokyoSuginamiCity/GreenSlowMobility-20261001.zip?st=2026-11-29T00%3A39%3A36Z&se=2026-11-29T00%3A41%3A36Z&sp=r&sv=2018-03-28&sr=b&sig=x7xGZQ4RG%2F5XT4lSBeWDtBynwXQaJm7zvJwjlWzIpyo%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/TokyoSuginamiCity/GreenSlowMobility-20261001.zip?st=2026-11-30T00%3A40%3A35Z&se=2026-11-30T00%3A42%3A35Z&sp=r&sv=2018-03-28&sr=b&sig=l3Jm2C56bpoL1xivwOZ0JDfxBFSBIKZvh37J%2Bw4RrqA%3D",
         "size_bytes": 5030,
         "sha256": "df0d121ec78fa36272e90ff1b33cd0719ac2c401323cd50436641b4caed697e4",
-        "downloaded_at": "2026-11-29T00:40:37.100137+00:00",
+        "downloaded_at": "2026-11-30T00:41:36.092189+00:00",
         "etag": "\"0x8DF4C5D899C3408\"",
         "last_modified": "Fri, 27 Nov 2026 08:07:53 GMT",
         "reused_existing": false
@@ -774,7 +768,7 @@
         "feed_id": "F025",
         "municipality": "杉並区",
         "service_name": "グリーンスローモビリティ",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-10-01",
         "feed_end_date": "2028-06-30",
@@ -835,10 +829,10 @@
         "status": "ok",
         "path": "data/raw/F026/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/HigashiyamatoCity/AllLines_CC0.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HigashiyamatoCity/AllLines_CC0-20261118.zip?st=2026-11-29T00%3A39%3A37Z&se=2026-11-29T00%3A41%3A37Z&sp=r&sv=2018-03-28&sr=b&sig=%2BAdrJTTWAmKIEHO36k2MSiDmEKZMrRRovOyWzuxpDlc%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HigashiyamatoCity/AllLines_CC0-20261118.zip?st=2026-11-30T00%3A40%3A36Z&se=2026-11-30T00%3A42%3A36Z&sp=r&sv=2018-03-28&sr=b&sig=PBbvKCJ%2FNVJmRtuAWx9YhKMT2ejtH0PnlkTaztfedG4%3D",
         "size_bytes": 29328,
         "sha256": "4204194bdff6bdcdcee41967c58f5ac798fb21f52d9fa94b1cbec1c08349e5a6",
-        "downloaded_at": "2026-11-29T00:40:38.744476+00:00",
+        "downloaded_at": "2026-11-30T00:41:37.129014+00:00",
         "etag": "\"0x8DF4612EA5CBF91\"",
         "last_modified": "Thu, 19 Nov 2026 07:58:36 GMT",
         "reused_existing": false
@@ -847,7 +841,7 @@
         "feed_id": "F026",
         "municipality": "東大和市",
         "service_name": "ちょこバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-02-09",
         "feed_end_date": "2027-03-31",
@@ -868,9 +862,9 @@
           "trips.txt": 84
         },
         "active_service_ids": [
-          "土日祝"
+          "平日"
         ],
-        "active_trip_count": 40,
+        "active_trip_count": 44,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -912,10 +906,10 @@
         "status": "ok",
         "path": "data/raw/F015/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/HigashiMurayamaCity/Alllines.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HigashiMurayamaCity/Alllines-20260401.zip?st=2026-11-29T00%3A39%3A39Z&se=2026-11-29T00%3A41%3A39Z&sp=r&sv=2018-03-28&sr=b&sig=HlwnHBTTQZsz1Qmo%2Booq%2FjlGq%2F4%2BeGM1F2JG%2B%2FgzABw%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/HigashiMurayamaCity/Alllines-20260401.zip?st=2026-11-30T00%3A40%3A37Z&se=2026-11-30T00%3A42%3A37Z&sp=r&sv=2018-03-28&sr=b&sig=vlfvTMcu%2B25nN1gusBb5K1xJyegFySK7KMKa4%2FQNw3U%3D",
         "size_bytes": 24915,
         "sha256": "5ee420e7c210e95a9480aa5306a1b333f4abf674ca3cf347840e81924a4d3eb9",
-        "downloaded_at": "2026-11-29T00:40:40.458418+00:00",
+        "downloaded_at": "2026-11-30T00:41:38.109018+00:00",
         "etag": "\"0x8DE9B71BD2DD5BD\"",
         "last_modified": "Thu, 16 Apr 2026 04:36:34 GMT",
         "reused_existing": false
@@ -924,7 +918,7 @@
         "feed_id": "F015",
         "municipality": "東村山市",
         "service_name": "グリーンバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-04-01",
         "feed_end_date": "2028-03-31",
@@ -945,11 +939,11 @@
           "trips.txt": 155
         },
         "active_service_ids": [
-          "土日祝",
-          "日祝",
+          "平日",
+          "平日土曜",
           "毎日"
         ],
-        "active_trip_count": 87,
+        "active_trip_count": 98,
         "has_shapes": false,
         "files": [
           "agency.txt",
@@ -1017,10 +1011,10 @@
         "status": "ok",
         "path": "data/raw/F013/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/KiyoseCity/KiyoBus.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/KiyoseCity/KiyoBus-20260401.zip?st=2026-11-29T00%3A39%3A46Z&se=2026-11-29T00%3A41%3A46Z&sp=r&sv=2018-03-28&sr=b&sig=Un7tvzwH5fnm7hjmsbFT2tSwz61qQRwbn4G8gwqkbvo%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/KiyoseCity/KiyoBus-20260401.zip?st=2026-11-30T00%3A40%3A42Z&se=2026-11-30T00%3A42%3A42Z&sp=r&sv=2018-03-28&sr=b&sig=741ElvPqt5Et7U13RF56OuzJH9%2FDmHvMafw9%2BWtVJus%3D",
         "size_bytes": 12452,
         "sha256": "a7b8601156df4fff295b095e8819d37ef26570d1358931c05a1dfaa90e98cad4",
-        "downloaded_at": "2026-11-29T00:40:46.864164+00:00",
+        "downloaded_at": "2026-11-30T00:41:43.374867+00:00",
         "etag": "\"0x8DE9073026AB371\"",
         "last_modified": "Thu, 02 Apr 2026 04:47:56 GMT",
         "reused_existing": false
@@ -1029,7 +1023,7 @@
         "feed_id": "F013",
         "municipality": "清瀬市",
         "service_name": "きよバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-04-01",
         "feed_end_date": "2027-11-23",
@@ -1050,7 +1044,7 @@
           "trips.txt": 48
         },
         "active_service_ids": [
-          "10-休日"
+          "10-平日"
         ],
         "active_trip_count": 16,
         "has_shapes": false,
@@ -1106,7 +1100,7 @@
         "resolved_url": "https://www.arcgis.com/sharing/rest/content/items/185d0dbc980443b8b60e135349e2ae5e/data",
         "size_bytes": 73419,
         "sha256": "bded3256e593b1864e0023ba4e7bb6d2ecc5c7a91bd4fead7b772b80191f804b",
-        "downloaded_at": "2026-11-29T00:40:47.007596+00:00",
+        "downloaded_at": "2026-11-30T00:41:43.717568+00:00",
         "etag": "\"1902e217130\"",
         "last_modified": null,
         "reused_existing": false
@@ -1115,7 +1109,7 @@
         "feed_id": "F001",
         "municipality": "渋谷区",
         "service_name": "ハチ公バス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2024-06-17",
         "feed_end_date": "2030-03-31",
@@ -1135,11 +1129,10 @@
           "trips.txt": 218
         },
         "active_service_ids": [
-          "休日",
           "全日",
-          "土曜・休日"
+          "平日"
         ],
-        "active_trip_count": 144,
+        "active_trip_count": 158,
         "has_shapes": false,
         "files": [
           "agency.txt",
@@ -1189,10 +1182,10 @@
         "status": "ok",
         "path": "data/raw/F018/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/mizuhotown/feeds/communitybus/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/mizuhotown/communitybus/ed5e3d3d-3faf-4f5a-862a-a88247aaa341/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_mizuhotown_communitybus_20260301_20261001095144.zip&AWSAccessKeyId=ASIARI5CFYANOLQQZJWS&Signature=rv8BoozyCqO3C01ViCeqW%2FRIJLc%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkcwRQIhALLiMbMj%2FIIskcGkeHZlm3oovGOkUTsHj6BcssfwQ%2FjGAiAGQvykLQI5J8S5n0Ktt859aViE76t4pNDTlSh51ubgECrZBAj5%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA4Nzg1MDA3NDEzOCIMXOWoJVmcq7x68m34Kq0Ekh0x9tnJcsVtSvXqO2ke1DW0aEkOms4oLvABH2Poy4FPmVgezzNGeBjvwPD%2FuXzqDZ6rPWwv21UZwAK1v9xBVjrC6adHhXi8DPadlgWrH2Odut4JPfMuGt3QioHCkfGTo3Jgor4ij138kJWW1HO7hiBFjASIXisucEqXPi5Gd8Uc%2FkccFUKPxUOqAbBaGfkuSDmgSvMvKqk9pbHU2HQcUfJiw%2BcVl7s4X0txiJXW3m4gTDEiMzKUnpbpaO%2Fo1h%2B2w5dpi%2FoVo1rpG44F585SdGNpFWuHuJnyzUJpBNGTc9TJK7BplzLmQakc9koL2rJbuFxOqwDzz%2F2zbHmWcNdbl2kT2GdhBdZUnV2PPr9InVM8II%2FIXdMTPbfHrkP5N%2BhlaImoV3nQoyH4fP9GaIRU0P%2BEADjzR8%2BjEvZpPjVkdi0ekortUGXajJN6Ffo5IBUtneLwLKIfq6zTjDR6Ot4cxIIOGqMLZHss7Q1bDIGhN9i%2Ff99t2fF6qsCzg47J5A6wTOM%2BbTavrRqkR5kL1dwoEyEOMygfExJ%2BTno3c0Xb7bbOe1%2Bahi0w%2Fscrxp6OYntZfI8Jxo3urSQuoxBlHyVFv8e%2BxZ82EbCeoHGeolmanOUjVb1RmxcD1q%2B40Eqcc%2Bjnqg9JUUfSoNZvjN0oFnHNEEHiG9RaRxMO%2FhcBXHFDydJSENJJfOiVCKANTNIEhh7%2F%2FnY1h3NT8G1W4T0KUj%2FiHwZQx9hN%2F4UlD30%2Fi0Qw6eGt2AY6owHPvEdp8Sv6rw9ACyDpBfVXFv1X2kFUuUxUQJD7uaKR4Xgho%2FeIdFQPXhrCcTJEtYRmEzW%2FK%2F9Xl1r4JP%2BvI2nM%2FRm8iynqLDMtqCFuaMgyYSNGdjcl3VygdMuOedCobYayqspYpT1MQUGixJmJtKLxA2Db%2BssXdgcrDM9C4guEwMIaaMlwRz8tpmHVbiQEcxvF%2Bx4pDm6E09qwRWbj1iGQYUl5&Expires=1795912907",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/mizuhotown/communitybus/ed5e3d3d-3faf-4f5a-862a-a88247aaa341/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_mizuhotown_communitybus_20260301_20261001095144.zip&AWSAccessKeyId=ASIARI5CFYANFM3MCAVH&Signature=P2rMIxe6dU0%2BV67tblvvagMdS70%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEkaDmFwLW5vcnRoZWFzdC0xIkgwRgIhANjTeTkbs5RJpk%2BQ4t6CN7dMdpF%2BFELi2UhvHMEEh3QKAiEAi5Vpjj7pDFCm04D89M0%2Bk85tIxxS58YC2sylrfxJbT4q0AQIERAFGgwwODc4NTAwNzQxMzgiDCoatLYmaRmufs5ggCqtBBxvrMMubRDImWIikAm%2FnAmkJDLd0MH7xhRFV%2FvndgnW6%2FopHakrc%2FJDw6J4rcyuV7F%2F5V5iPF%2Bj8%2B7P9Ws7w4pEC3eDxlQ%2FY%2BIk1HHDWfTmO0kpUAItHKuCY4lh4I48y7XFPcEcwDR3mgIGUb6bGFaokn2GbFjS1lE%2Ft8dkh3l%2FA5Do7kfp7jPINrQD%2BhB%2FRMMQnWSFMMjh33u50K53WbFrz4zdw4ZoItWwfhWVF4Flg1ULRe7Ogx%2BEGqKgMBV3OeYmxEfsiFTVE6%2FTB72ZF2lMoAHqSJZ8zYBm7c7Z%2FoHdHqVeMBUw2s2uVDGMTTYJM0BQAVskKJSN76YQmTVPKKCmQw0LeCNEyKLE8hZHZNWG1UG8F8RJw6pJuuuyfWW8yMugjDM4n0g4graS76QcsgzwArrQSh0KOQkyrPLqdUcR%2FLVSFvdD4gUxofhIX%2BtGsqTubMhnlhbKaanRKmFiLx3A%2F8mKVe9wzaqPxKZ3L0fOiM2W6oZM12Hs%2FXqTOUGnt%2FwKCnInZruI2jjtPBI87A384m5RXnueRmjgk%2Bf1Ft%2BiJju1QGPmwHA%2Bijqh6S8sthvPIyQ3tODCOm7tC4NCPAot%2FpdD0gY37%2BIyiQbdjtugN3srrVkyTJ8tUeRynsICb8EywQiUtqU86iCiLgFjRdilhAYNitC6izSTlU2j4FpyrarXZuyo6umLG5nmtXySmEiCk%2BZjrqxCmh37yPiXl2UUy1htE4KH5Ej8F6VyMN2Ls9gGOqIBDytLi6mWueG6rDr5jxFaEi1MiocOEj4Yq6im9AOV6zSMpHIjfLkpmzkO76oAv%2FfIlXO4lWq%2FuDYjU6W9j4dS7uVkLcrLN9Q6ky6j8okDfQpWSG10UlFS6jGYbhaXuBAr8vCaZLqkRUYOaaUVRsHRWRljmsW7ygD9yWPgODShSuLZ7HGzhwjbvsuIxQCKoD%2FO7kSjLz08Vv2ckGXm82nibPzR&Expires=1795999364",
         "size_bytes": 36525,
         "sha256": "60cc19db06e06fd068982decb41d397176dc85439c2faaa3085f1ca18bac3196",
-        "downloaded_at": "2026-11-29T00:40:48.475378+00:00",
+        "downloaded_at": "2026-11-30T00:41:44.674045+00:00",
         "etag": "\"68455d87d56beb10d8cae21e9f0f4829\"",
         "last_modified": "Thu, 01 Oct 2026 00:51:26 GMT",
         "reused_existing": false
@@ -1201,7 +1194,7 @@
         "feed_id": "F018",
         "municipality": "瑞穂町",
         "service_name": "コミュニティバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-03-01",
         "feed_end_date": "2027-03-31",
@@ -1223,9 +1216,9 @@
           "trips.txt": 94
         },
         "active_service_ids": [
-          "土休日"
+          "平日"
         ],
-        "active_trip_count": 44,
+        "active_trip_count": 50,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -1268,10 +1261,10 @@
         "status": "ok",
         "path": "data/raw/F016/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/MachidaCity/AllLines.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/MachidaCity/AllLines-20261001.zip?st=2026-11-29T00%3A39%3A49Z&se=2026-11-29T00%3A41%3A49Z&sp=r&sv=2018-03-28&sr=b&sig=nW0%2B%2Fmjyd7ANorG%2BEl475ZC%2FyzCsV0HIHWV0tcBiovU%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/MachidaCity/AllLines-20261001.zip?st=2026-11-30T00%3A40%3A45Z&se=2026-11-30T00%3A42%3A45Z&sp=r&sv=2018-03-28&sr=b&sig=w1ZQTbp4XelEvcmWmOYhb3xVgF05bEAtJPSjG%2BJLjMc%3D",
         "size_bytes": 42547,
         "sha256": "0c40f90080cfd1e24fce993d535a2047ab29c91356a6db88bb14b965fc79fb06",
-        "downloaded_at": "2026-11-29T00:40:50.152941+00:00",
+        "downloaded_at": "2026-11-30T00:41:46.532138+00:00",
         "etag": "\"0x8DF3A3C18F74E99\"",
         "last_modified": "Wed, 04 Nov 2026 06:23:10 GMT",
         "reused_existing": false
@@ -1280,7 +1273,7 @@
         "feed_id": "F016",
         "municipality": "町田市",
         "service_name": "市民バス・コミュニティバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2020-12-01",
         "feed_end_date": "2029-03-31",
@@ -1302,10 +1295,12 @@
           "trips.txt": 185
         },
         "active_service_ids": [
-          "S2",
-          "S3"
+          "S1",
+          "S3",
+          "S4",
+          "S5"
         ],
-        "active_trip_count": 87,
+        "active_trip_count": 158,
         "has_shapes": false,
         "files": [
           "agency.txt",
@@ -1357,10 +1352,10 @@
         "status": "ok",
         "path": "data/raw/F028/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/kozushimavillage/feeds/kozushimavillagebus/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/kozushimavillage/kozushimavillagebus/35f940a3-b0ff-4cb2-80a4-21599fb11991/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_kozushimavillage_kozushimavillagebus_20260129_20260209085722.zip&AWSAccessKeyId=ASIARI5CFYANOLQQZJWS&Signature=OTElyn7AC01G8URRrIVfzpU5BTs%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkcwRQIhALLiMbMj%2FIIskcGkeHZlm3oovGOkUTsHj6BcssfwQ%2FjGAiAGQvykLQI5J8S5n0Ktt859aViE76t4pNDTlSh51ubgECrZBAj5%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA4Nzg1MDA3NDEzOCIMXOWoJVmcq7x68m34Kq0Ekh0x9tnJcsVtSvXqO2ke1DW0aEkOms4oLvABH2Poy4FPmVgezzNGeBjvwPD%2FuXzqDZ6rPWwv21UZwAK1v9xBVjrC6adHhXi8DPadlgWrH2Odut4JPfMuGt3QioHCkfGTo3Jgor4ij138kJWW1HO7hiBFjASIXisucEqXPi5Gd8Uc%2FkccFUKPxUOqAbBaGfkuSDmgSvMvKqk9pbHU2HQcUfJiw%2BcVl7s4X0txiJXW3m4gTDEiMzKUnpbpaO%2Fo1h%2B2w5dpi%2FoVo1rpG44F585SdGNpFWuHuJnyzUJpBNGTc9TJK7BplzLmQakc9koL2rJbuFxOqwDzz%2F2zbHmWcNdbl2kT2GdhBdZUnV2PPr9InVM8II%2FIXdMTPbfHrkP5N%2BhlaImoV3nQoyH4fP9GaIRU0P%2BEADjzR8%2BjEvZpPjVkdi0ekortUGXajJN6Ffo5IBUtneLwLKIfq6zTjDR6Ot4cxIIOGqMLZHss7Q1bDIGhN9i%2Ff99t2fF6qsCzg47J5A6wTOM%2BbTavrRqkR5kL1dwoEyEOMygfExJ%2BTno3c0Xb7bbOe1%2Bahi0w%2Fscrxp6OYntZfI8Jxo3urSQuoxBlHyVFv8e%2BxZ82EbCeoHGeolmanOUjVb1RmxcD1q%2B40Eqcc%2Bjnqg9JUUfSoNZvjN0oFnHNEEHiG9RaRxMO%2FhcBXHFDydJSENJJfOiVCKANTNIEhh7%2F%2FnY1h3NT8G1W4T0KUj%2FiHwZQx9hN%2F4UlD30%2Fi0Qw6eGt2AY6owHPvEdp8Sv6rw9ACyDpBfVXFv1X2kFUuUxUQJD7uaKR4Xgho%2FeIdFQPXhrCcTJEtYRmEzW%2FK%2F9Xl1r4JP%2BvI2nM%2FRm8iynqLDMtqCFuaMgyYSNGdjcl3VygdMuOedCobYayqspYpT1MQUGixJmJtKLxA2Db%2BssXdgcrDM9C4guEwMIaaMlwRz8tpmHVbiQEcxvF%2Bx4pDm6E09qwRWbj1iGQYUl5&Expires=1795912910",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/kozushimavillage/kozushimavillagebus/35f940a3-b0ff-4cb2-80a4-21599fb11991/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_kozushimavillage_kozushimavillagebus_20260129_20260209085722.zip&AWSAccessKeyId=ASIARI5CFYANFM3MCAVH&Signature=xxAJfKTFzH8N9NGXvxd9RIXUIKM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEkaDmFwLW5vcnRoZWFzdC0xIkgwRgIhANjTeTkbs5RJpk%2BQ4t6CN7dMdpF%2BFELi2UhvHMEEh3QKAiEAi5Vpjj7pDFCm04D89M0%2Bk85tIxxS58YC2sylrfxJbT4q0AQIERAFGgwwODc4NTAwNzQxMzgiDCoatLYmaRmufs5ggCqtBBxvrMMubRDImWIikAm%2FnAmkJDLd0MH7xhRFV%2FvndgnW6%2FopHakrc%2FJDw6J4rcyuV7F%2F5V5iPF%2Bj8%2B7P9Ws7w4pEC3eDxlQ%2FY%2BIk1HHDWfTmO0kpUAItHKuCY4lh4I48y7XFPcEcwDR3mgIGUb6bGFaokn2GbFjS1lE%2Ft8dkh3l%2FA5Do7kfp7jPINrQD%2BhB%2FRMMQnWSFMMjh33u50K53WbFrz4zdw4ZoItWwfhWVF4Flg1ULRe7Ogx%2BEGqKgMBV3OeYmxEfsiFTVE6%2FTB72ZF2lMoAHqSJZ8zYBm7c7Z%2FoHdHqVeMBUw2s2uVDGMTTYJM0BQAVskKJSN76YQmTVPKKCmQw0LeCNEyKLE8hZHZNWG1UG8F8RJw6pJuuuyfWW8yMugjDM4n0g4graS76QcsgzwArrQSh0KOQkyrPLqdUcR%2FLVSFvdD4gUxofhIX%2BtGsqTubMhnlhbKaanRKmFiLx3A%2F8mKVe9wzaqPxKZ3L0fOiM2W6oZM12Hs%2FXqTOUGnt%2FwKCnInZruI2jjtPBI87A384m5RXnueRmjgk%2Bf1Ft%2BiJju1QGPmwHA%2Bijqh6S8sthvPIyQ3tODCOm7tC4NCPAot%2FpdD0gY37%2BIyiQbdjtugN3srrVkyTJ8tUeRynsICb8EywQiUtqU86iCiLgFjRdilhAYNitC6izSTlU2j4FpyrarXZuyo6umLG5nmtXySmEiCk%2BZjrqxCmh37yPiXl2UUy1htE4KH5Ej8F6VyMN2Ls9gGOqIBDytLi6mWueG6rDr5jxFaEi1MiocOEj4Yq6im9AOV6zSMpHIjfLkpmzkO76oAv%2FfIlXO4lWq%2FuDYjU6W9j4dS7uVkLcrLN9Q6ky6j8okDfQpWSG10UlFS6jGYbhaXuBAr8vCaZLqkRUYOaaUVRsHRWRljmsW7ygD9yWPgODShSuLZ7HGzhwjbvsuIxQCKoD%2FO7kSjLz08Vv2ckGXm82nibPzR&Expires=1795999367",
         "size_bytes": 130178,
         "sha256": "84a29423238cdc1513a7d20c82520add0fa1047b8f828381bd8d13cb0ee0789a",
-        "downloaded_at": "2026-11-29T00:40:51.666933+00:00",
+        "downloaded_at": "2026-11-30T00:41:47.669808+00:00",
         "etag": "\"5798c2948aa16cea1100265d5af29a7f\"",
         "last_modified": "Sun, 08 Feb 2026 23:55:42 GMT",
         "reused_existing": false
@@ -1369,7 +1364,7 @@
         "feed_id": "F028",
         "municipality": "神津島村",
         "service_name": "村営バス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-01-29",
         "feed_end_date": "2027-01-28",
@@ -1390,8 +1385,10 @@
           "translations.txt": 54,
           "trips.txt": 192
         },
-        "active_service_ids": [],
-        "active_trip_count": 0,
+        "active_service_ids": [
+          "９月２４日-１月２８日"
+        ],
+        "active_trip_count": 17,
         "has_shapes": true,
         "files": [
           "agency.txt",
@@ -1409,18 +1406,9 @@
           "translations.txt",
           "trips.txt"
         ],
-        "issues": [
-          {
-            "severity": "warning",
-            "code": "no_active_service",
-            "message": "No active service_id found for 2026-11-29",
-            "table": null,
-            "row": null,
-            "sample": []
-          }
-        ],
+        "issues": [],
         "error_count": 0,
-        "warning_count": 1,
+        "warning_count": 0,
         "is_valid": true
       },
       "stop_count": 18,
@@ -1443,10 +1431,10 @@
         "status": "ok",
         "path": "data/raw/F014/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/tachikawacity/feeds/kururinbus/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/tachikawacity/kururinbus/593967fd-2228-42f0-bb3a-4c8e81cb9c78/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_tachikawacity_kururinbus_20260401_20260330141728.zip&AWSAccessKeyId=ASIARI5CFYANBWLNUT4I&Signature=KLYcrTYRYJeKPwTnhs%2BwI08ZOsM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkYwRAIgAo3CEWp0ugh2EdkTQ0vaf41d1ITZb%2FxBJm15H39DeocCICxd8%2Fl1aO6mPvRfgh262HKwdKBDexy2lpTtgp8ztvXnKtkECPn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDg3ODUwMDc0MTM4IgzaTVRdDKvDGRN8qkIqrQRs2jakJ46q%2FQy5uB7CcCchls3UpglFdJB6dASKghk7G%2FF4eVhgrFfc8e%2FaE9DApfX4g%2BYDAfExWHraF1EeLAxqTveA5DLPl%2B3pDhz0BKpWXEdPjqVkZZ%2FAhpgruCbBEpLLLM197G4sWyPMAUHoNcHdCf7anRauMAO7F3A%2B1Sz%2BIy7cX4jFlmP1WI0OfDkYUnNtc088JOVT3Q60rsHuZzR7oBtvlDKNjxTGuOERjdqQSJTk0N4moCXBd6DH7ReBYWDrte%2FHkWBMohArJSfWLxEImaPGcfoq8yUvxlLUTwuIAXOjJqN%2FMMUSHVlaRE8zF9iiZ%2Bttj%2BSCKzYSr8qaVC3Yv1cHIATDhTKu1bsTk%2FRo4WVRUilOY22Ha2yMEcJn64n1nTDdSJ26mnUz%2BLZuQYpt%2FIWwK6eaKMlf0yACURm8MtS1MHbgX93H3kESlKwDUanZcVDxLS1Bwz%2B9yGO0j2%2FMawo6S9B9V9g1t89s0Ze%2FK9Nam5Vis9m1SVm9R9FvxxXOrBMR7iOwPjLmHxyee75hsEsRPw9F2f5HA3j76Kp%2F5GBqeR%2F2iiOMTsoV6SAiCrTm8Eo20zt4p5rMtR7wIP2uNToy%2BvfXKakkapJm1aHIqJwOp9zerI4AOe%2BVtnlo7c%2FBeeQNODa%2FSFIHYzCagz%2BdjcwhqwPq53KzvXCSGpfvS%2FCwGnVyYhW%2ByIYCmXVXnjZwCMqI1umFOdzojDhJGK54gENls5IFnJsOFqEsVTDp4a3YBjqkAfTlLvuvYtbS7D1iRzOTRCkVOoMX4ieVle95U0T%2Fm%2FLu4m7AxUmZw4L4i5yr19WAxElJ97OUQvTb%2FYV%2FLCL%2BzYUMlvABgM6zdffu9ijStQ%2FpKYapJsri5fyT2EMDKunZ1EHKFceUCoPxWO%2BtXSb9ztcw4b8IwFb1rF2K1Xbn8NqPark7hX0hS%2F7cQtHI9ahZm8mkHJP5cdxT7Tu7mP2U0%2BZ8nijG&Expires=1795912912",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/tachikawacity/kururinbus/593967fd-2228-42f0-bb3a-4c8e81cb9c78/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_tachikawacity_kururinbus_20260401_20260330141728.zip&AWSAccessKeyId=ASIARI5CFYANFM3MCAVH&Signature=C%2FHb%2FOIg8nwQWdoI8WI1gPlE%2BBA%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEkaDmFwLW5vcnRoZWFzdC0xIkgwRgIhANjTeTkbs5RJpk%2BQ4t6CN7dMdpF%2BFELi2UhvHMEEh3QKAiEAi5Vpjj7pDFCm04D89M0%2Bk85tIxxS58YC2sylrfxJbT4q0AQIERAFGgwwODc4NTAwNzQxMzgiDCoatLYmaRmufs5ggCqtBBxvrMMubRDImWIikAm%2FnAmkJDLd0MH7xhRFV%2FvndgnW6%2FopHakrc%2FJDw6J4rcyuV7F%2F5V5iPF%2Bj8%2B7P9Ws7w4pEC3eDxlQ%2FY%2BIk1HHDWfTmO0kpUAItHKuCY4lh4I48y7XFPcEcwDR3mgIGUb6bGFaokn2GbFjS1lE%2Ft8dkh3l%2FA5Do7kfp7jPINrQD%2BhB%2FRMMQnWSFMMjh33u50K53WbFrz4zdw4ZoItWwfhWVF4Flg1ULRe7Ogx%2BEGqKgMBV3OeYmxEfsiFTVE6%2FTB72ZF2lMoAHqSJZ8zYBm7c7Z%2FoHdHqVeMBUw2s2uVDGMTTYJM0BQAVskKJSN76YQmTVPKKCmQw0LeCNEyKLE8hZHZNWG1UG8F8RJw6pJuuuyfWW8yMugjDM4n0g4graS76QcsgzwArrQSh0KOQkyrPLqdUcR%2FLVSFvdD4gUxofhIX%2BtGsqTubMhnlhbKaanRKmFiLx3A%2F8mKVe9wzaqPxKZ3L0fOiM2W6oZM12Hs%2FXqTOUGnt%2FwKCnInZruI2jjtPBI87A384m5RXnueRmjgk%2Bf1Ft%2BiJju1QGPmwHA%2Bijqh6S8sthvPIyQ3tODCOm7tC4NCPAot%2FpdD0gY37%2BIyiQbdjtugN3srrVkyTJ8tUeRynsICb8EywQiUtqU86iCiLgFjRdilhAYNitC6izSTlU2j4FpyrarXZuyo6umLG5nmtXySmEiCk%2BZjrqxCmh37yPiXl2UUy1htE4KH5Ej8F6VyMN2Ls9gGOqIBDytLi6mWueG6rDr5jxFaEi1MiocOEj4Yq6im9AOV6zSMpHIjfLkpmzkO76oAv%2FfIlXO4lWq%2FuDYjU6W9j4dS7uVkLcrLN9Q6ky6j8okDfQpWSG10UlFS6jGYbhaXuBAr8vCaZLqkRUYOaaUVRsHRWRljmsW7ygD9yWPgODShSuLZ7HGzhwjbvsuIxQCKoD%2FO7kSjLz08Vv2ckGXm82nibPzR&Expires=1795999368",
         "size_bytes": 35630,
         "sha256": "101a2549fd9276be2fbeb9b2123f901e1f7a196392fc9792075ffa7fcde50de5",
-        "downloaded_at": "2026-11-29T00:40:53.078491+00:00",
+        "downloaded_at": "2026-11-30T00:41:48.658723+00:00",
         "etag": "\"b7e34b39574ceae7194f4daf182044a1\"",
         "last_modified": "Mon, 30 Mar 2026 05:07:46 GMT",
         "reused_existing": false
@@ -1455,7 +1443,7 @@
         "feed_id": "F014",
         "municipality": "立川市",
         "service_name": "くるりん",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-04-01",
         "feed_end_date": "2027-03-31",
@@ -1475,9 +1463,9 @@
           "trips.txt": 173
         },
         "active_service_ids": [
-          "土日祝"
+          "平日"
         ],
-        "active_trip_count": 33,
+        "active_trip_count": 81,
         "has_shapes": false,
         "files": [
           "agency.txt",
@@ -1527,10 +1515,10 @@
         "status": "ok",
         "path": "data/raw/F029/feed.zip",
         "requested_url": "https://api.gtfs-data.jp/v2/organizations/arakawacity/feeds/sakura/files/feed.zip",
-        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/arakawacity/sakura/f42df805-0434-4196-af64-c9641b284388/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_arakawacity_sakura_20260301_20260304112838.zip&AWSAccessKeyId=ASIARI5CFYANBWLNUT4I&Signature=T2qJvLPmjhcAbSw1jg%2FMyEQoYoQ%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEDAaDmFwLW5vcnRoZWFzdC0xIkYwRAIgAo3CEWp0ugh2EdkTQ0vaf41d1ITZb%2FxBJm15H39DeocCICxd8%2Fl1aO6mPvRfgh262HKwdKBDexy2lpTtgp8ztvXnKtkECPn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDg3ODUwMDc0MTM4IgzaTVRdDKvDGRN8qkIqrQRs2jakJ46q%2FQy5uB7CcCchls3UpglFdJB6dASKghk7G%2FF4eVhgrFfc8e%2FaE9DApfX4g%2BYDAfExWHraF1EeLAxqTveA5DLPl%2B3pDhz0BKpWXEdPjqVkZZ%2FAhpgruCbBEpLLLM197G4sWyPMAUHoNcHdCf7anRauMAO7F3A%2B1Sz%2BIy7cX4jFlmP1WI0OfDkYUnNtc088JOVT3Q60rsHuZzR7oBtvlDKNjxTGuOERjdqQSJTk0N4moCXBd6DH7ReBYWDrte%2FHkWBMohArJSfWLxEImaPGcfoq8yUvxlLUTwuIAXOjJqN%2FMMUSHVlaRE8zF9iiZ%2Bttj%2BSCKzYSr8qaVC3Yv1cHIATDhTKu1bsTk%2FRo4WVRUilOY22Ha2yMEcJn64n1nTDdSJ26mnUz%2BLZuQYpt%2FIWwK6eaKMlf0yACURm8MtS1MHbgX93H3kESlKwDUanZcVDxLS1Bwz%2B9yGO0j2%2FMawo6S9B9V9g1t89s0Ze%2FK9Nam5Vis9m1SVm9R9FvxxXOrBMR7iOwPjLmHxyee75hsEsRPw9F2f5HA3j76Kp%2F5GBqeR%2F2iiOMTsoV6SAiCrTm8Eo20zt4p5rMtR7wIP2uNToy%2BvfXKakkapJm1aHIqJwOp9zerI4AOe%2BVtnlo7c%2FBeeQNODa%2FSFIHYzCagz%2BdjcwhqwPq53KzvXCSGpfvS%2FCwGnVyYhW%2ByIYCmXVXnjZwCMqI1umFOdzojDhJGK54gENls5IFnJsOFqEsVTDp4a3YBjqkAfTlLvuvYtbS7D1iRzOTRCkVOoMX4ieVle95U0T%2Fm%2FLu4m7AxUmZw4L4i5yr19WAxElJ97OUQvTb%2FYV%2FLCL%2BzYUMlvABgM6zdffu9ijStQ%2FpKYapJsri5fyT2EMDKunZ1EHKFceUCoPxWO%2BtXSb9ztcw4b8IwFb1rF2K1Xbn8NqPark7hX0hS%2F7cQtHI9ahZm8mkHJP5cdxT7Tu7mP2U0%2BZ8nijG&Expires=1795912913",
+        "resolved_url": "https://prodgtfsdatareposharedinfrasta-filebucketcdfcd6de-1qqhtsxlwh6la.s3.amazonaws.com/arakawacity/sakura/f42df805-0434-4196-af64-c9641b284388/feed.zip?response-content-disposition=attachment%3B%20filename%3Dfeed_arakawacity_sakura_20260301_20260304112838.zip&AWSAccessKeyId=ASIARI5CFYANCOOUA7N2&Signature=7yhvjfFhMRrpdmCbNOSXZ0skJgE%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEEgaDmFwLW5vcnRoZWFzdC0xIkYwRAIgSJW0C1jXJVvz8DsIcwhiB%2FhdHVrMVFotB0ByteBJGS0CIEm1K9bdGLO7LMmQGkvD6avplYfv7ugdoACQEXxJy0dEKtAECBIQBRoMMDg3ODUwMDc0MTM4IgwRnb%2Bc1bi1mfuJxxoqrQSB7RYTEVsScOG5F5huaiX%2FyL1b%2Be2EeszxG1w%2FI8Sdk2vFvQ3%2FKQjIEj39BSKtiaY%2FgYxJzelekBC0K1iyNYwH1eCPAFmdI1DmZx0eVED5pDr8gNgOe19fH1%2BlB9wBuJxmghwIcH6taLsKxIY23%2F4F6rXDKaSj7Mn9Xqh5vEophSJfSreIbPXXxsJHSciDPJpAJ67BBrgY%2BqFZrL9yRO4bSLWk%2BLW%2FDWr7WtcypBRAijMFopHRfdf8%2FAtdXRk%2F3YraKxk6CvYvVTnMJRVf7W%2Bz0sDGehwbVP0iX1RUuc1KaG%2FjMMXOkFvTrRt%2BxOofeRF1gosOaiL3AkU9IvGXHCW%2BeP8lYFv0wnj4fESJnE4Pl1pmbLjBBELH%2BixuBF3yYjDAEV%2BhNjZe6uLdbSPjqQCfyhrYIWZrGv16hBojG41y%2BOyXCJbmCC%2BU4fooWQ53TF9Tzk21jn8bVUlL6cNrBlcHnylS4aOPtZqVzfHVhZFlZPh5NEMcgecyJaocK2bouja5OztugSWFWSqG13OtcXOUMfgSzmRPl%2FRVHZVP3SfzIOIkGZmBByjBdUvpKu8I%2FW%2BOW5qSNhcNwXbkgX7GIVV3uFIfg9f1R%2B3usQ9VkliLZEk9DUKOq1NvRKhP55CvB7iTV2bUUX%2Fv4PlTQECuM1KoPQwIa5NlWhgq2zJ%2Fvf3YRq0IwLg8FXAp6oudmKfR2PfDhr50b0oQZ0tLYf9fW4nwhl5WEGZ%2BAj7YK2ApaTDDhbPYBjqkAYiag%2BMp4%2Fc9RpC44reAcl%2FaHZQfrDINnsPM0JPx9vu2ebnm%2FQk9jAAHxLrft2ZMfbN3l0sZ974QyRldt3wZZQrNI2kkFl8cZOjrWv4dAqh4aJTglTRIf4M5COwHJs937dvhJ0hk9UZxK4skjzFSI3EXiVQDSlIMjbMUh7MKHX6lRawLci3AUvrKksSdPajGXebzNeA10N2VGm%2BksFSHNSVw7276&Expires=1795999369",
         "size_bytes": 12154,
         "sha256": "9d4336d0d39341f732ab3a70eb4febc38ca82f1c2a62863bfa57770bef9e08b0",
-        "downloaded_at": "2026-11-29T00:40:54.346818+00:00",
+        "downloaded_at": "2026-11-30T00:41:49.700981+00:00",
         "etag": "\"a5eb34855dc7c57198178b61d789a27a\"",
         "last_modified": "Wed, 04 Mar 2026 02:27:46 GMT",
         "reused_existing": false
@@ -1539,7 +1527,7 @@
         "feed_id": "F029",
         "municipality": "荒川区",
         "service_name": "コミュニティバスさくら",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-03-01",
         "feed_end_date": "2027-03-21",
@@ -1561,7 +1549,7 @@
           "trips.txt": 34
         },
         "active_service_ids": [
-          "土休日",
+          "平日",
           "毎日"
         ],
         "active_trip_count": 28,
@@ -1607,10 +1595,10 @@
         "status": "ok",
         "path": "data/raw/F030/feed.zip",
         "requested_url": "https://api-public.odpt.org/api/v4/files/odpt/NishitokyoCity/AllLines.zip?date=current",
-        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/NishitokyoCity/AllLines-20260401.zip?st=2026-11-29T00%3A39%3A54Z&se=2026-11-29T00%3A41%3A54Z&sp=r&sv=2018-03-28&sr=b&sig=3cWQF6wV4FLolIgYDfmRArgG37bmz2r5rSN2LCHdJaw%3D",
+        "resolved_url": "https://dataodpt.blob.core.windows.net/files-open/odpt/NishitokyoCity/AllLines-20260401.zip?st=2026-11-30T00%3A40%3A50Z&se=2026-11-30T00%3A42%3A50Z&sp=r&sv=2018-03-28&sr=b&sig=XUDyTPT3lFz2uMqzAyX%2BCvN87Fmfmzgv0YbrzFNGcik%3D",
         "size_bytes": 100833,
         "sha256": "154f7f38860b381c56ab02ca24c73bf7d2673c9b57520fcae0072f6bf083e637",
-        "downloaded_at": "2026-11-29T00:40:56.021890+00:00",
+        "downloaded_at": "2026-11-30T00:41:50.795509+00:00",
         "etag": "\"0x8DE8E25FD93CBB4\"",
         "last_modified": "Mon, 30 Mar 2026 06:31:35 GMT",
         "reused_existing": false
@@ -1619,7 +1607,7 @@
         "feed_id": "F030",
         "municipality": "西東京市",
         "service_name": "はなバス",
-        "service_date": "2026-11-29",
+        "service_date": "2026-11-30",
         "status": "valid",
         "feed_start_date": "2026-04-01",
         "feed_end_date": "2027-03-31",
@@ -1640,9 +1628,9 @@
           "trips.txt": 514
         },
         "active_service_ids": [
-          "土休日"
+          "平日"
         ],
-        "active_trip_count": 211,
+        "active_trip_count": 227,
         "has_shapes": true,
         "files": [
           "agency.txt",
