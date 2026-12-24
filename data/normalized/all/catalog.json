@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:33:42.211640+00:00",
+  "generated_at": "2026-12-24T00:34:03.009661+00:00",
   "feed_count": 20,
   "feeds": [
     {
@@ -61,9 +61,9 @@
       "status": "ok",
       "stop_count": 127,
       "route_geometry_count": 17,
-      "feed_start_date": "2026-03-01",
-      "feed_end_date": "2027-12-31",
-      "feed_version": "megu_20260301_003",
+      "feed_start_date": "2026-12-18",
+      "feed_end_date": "2028-06-30",
+      "feed_version": "megu_20261218_001",
       "active_trip_count": 171
     },
     {
