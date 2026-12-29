@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:37:36.995087+00:00",
+  "generated_at": "2026-12-29T00:40:58.823286+00:00",
   "feed_count": 20,
   "feeds": [
     {
@@ -64,7 +64,7 @@
       "feed_start_date": "2026-12-18",
       "feed_end_date": "2028-06-30",
       "feed_version": "megu_20261218_001",
-      "active_trip_count": 171
+      "active_trip_count": 119
     },
     {
       "id": "F010",
@@ -128,7 +128,7 @@
       "feed_start_date": "2026-02-10",
       "feed_end_date": "2027-02-10",
       "feed_version": "2026/02/09改正-見える化ver2.6e",
-      "active_trip_count": 24
+      "active_trip_count": 18
     },
     {
       "id": "F003",
@@ -179,7 +179,7 @@
       "feed_start_date": "2026-02-09",
       "feed_end_date": "2027-03-31",
       "feed_version": "2026/11/18改正-江戸街道停留所移設",
-      "active_trip_count": 44
+      "active_trip_count": 0
     },
     {
       "id": "F015",
@@ -195,7 +195,7 @@
       "feed_start_date": "2026-04-01",
       "feed_end_date": "2028-03-31",
       "feed_version": null,
-      "active_trip_count": 98
+      "active_trip_count": 0
     },
     {
       "id": "F013",
@@ -243,7 +243,7 @@
       "feed_start_date": "2026-03-01",
       "feed_end_date": "2027-03-31",
       "feed_version": "20260301改正",
-      "active_trip_count": 50
+      "active_trip_count": 0
     },
     {
       "id": "F016",
@@ -259,7 +259,7 @@
       "feed_start_date": "2026-04-01",
       "feed_end_date": "2031-12-31",
       "feed_version": "2026_11_9_busteiisetsu-2026年12月02日 11時30分08秒-西沢ツールver8.31",
-      "active_trip_count": 158
+      "active_trip_count": 99
     },
     {
       "id": "F028",
