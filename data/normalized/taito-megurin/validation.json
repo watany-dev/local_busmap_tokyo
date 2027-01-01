@@ -2,7 +2,7 @@
   "feed_id": "F022",
   "municipality": "台東区",
   "service_name": "めぐりん",
-  "service_date": "2026-12-31",
+  "service_date": "2027-01-01",
   "status": "valid",
   "feed_start_date": "2026-12-18",
   "feed_end_date": "2028-06-30",
@@ -24,9 +24,9 @@
   },
   "active_service_ids": [
     "北南_年末年始",
-    "東西_DEC"
+    "東西_JAN"
   ],
-  "active_trip_count": 102,
+  "active_trip_count": 97,
   "has_shapes": true,
   "files": [
     "agency.txt",

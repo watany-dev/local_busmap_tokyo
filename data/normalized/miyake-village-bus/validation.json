@@ -2,8 +2,8 @@
   "feed_id": "F020",
   "municipality": "三宅村",
   "service_name": "村営バス",
-  "service_date": "2026-12-31",
-  "status": "valid",
+  "service_date": "2027-01-01",
+  "status": "expired",
   "feed_start_date": "2025-09-29",
   "feed_end_date": "2026-12-31",
   "feed_version": "2019/07/01改正-見える化ver2.6e",
@@ -21,16 +21,8 @@
     "translations.txt": 321,
     "trips.txt": 34
   },
-  "active_service_ids": [
-    "全日三池港船連絡バス",
-    "全日伊ヶ谷港船連絡バス",
-    "全日錆ヶ浜港船連絡バス",
-    "平日",
-    "平日三池港",
-    "平日伊ヶ谷港",
-    "平日錆ヶ浜港"
-  ],
-  "active_trip_count": 20,
+  "active_service_ids": [],
+  "active_trip_count": 0,
   "has_shapes": false,
   "files": [
     "agency.txt",
@@ -54,9 +46,25 @@
       "table": "shapes.txt",
       "row": null,
       "sample": []
+    },
+    {
+      "severity": "error",
+      "code": "feed_expired",
+      "message": "Service date 2027-01-01 is after feed end 2026-12-31",
+      "table": null,
+      "row": null,
+      "sample": []
+    },
+    {
+      "severity": "warning",
+      "code": "no_active_service",
+      "message": "No active service_id found for 2027-01-01",
+      "table": null,
+      "row": null,
+      "sample": []
     }
   ],
-  "error_count": 0,
-  "warning_count": 1,
-  "is_valid": true
+  "error_count": 1,
+  "warning_count": 2,
+  "is_valid": false
 }
