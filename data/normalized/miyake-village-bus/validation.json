@@ -2,7 +2,7 @@
   "feed_id": "F020",
   "municipality": "三宅村",
   "service_name": "村営バス",
-  "service_date": "2027-01-01",
+  "service_date": "2027-01-02",
   "status": "expired",
   "feed_start_date": "2025-09-29",
   "feed_end_date": "2026-12-31",
@@ -50,7 +50,7 @@
     {
       "severity": "error",
       "code": "feed_expired",
-      "message": "Service date 2027-01-01 is after feed end 2026-12-31",
+      "message": "Service date 2027-01-02 is after feed end 2026-12-31",
       "table": null,
       "row": null,
       "sample": []
@@ -58,7 +58,7 @@
     {
       "severity": "warning",
       "code": "no_active_service",
-      "message": "No active service_id found for 2027-01-01",
+      "message": "No active service_id found for 2027-01-02",
       "table": null,
       "row": null,
       "sample": []
